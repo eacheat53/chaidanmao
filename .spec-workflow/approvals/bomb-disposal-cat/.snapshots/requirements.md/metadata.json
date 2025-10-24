@@ -1,0 +1,14 @@
+{
+  "filePath": ".spec-workflow/specs/bomb-disposal-cat/requirements.md",
+  "currentVersion": 1,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-24T15:04:26.634Z",
+      "trigger": "initial",
+      "approvalId": "approval_1761318266623_aiai0lwjf",
+      "approvalTitle": "Bomb Disposal Cat - Requirements"
+    }
+  ]
+}

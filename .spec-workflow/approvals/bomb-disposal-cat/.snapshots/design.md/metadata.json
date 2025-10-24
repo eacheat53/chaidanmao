@@ -1,0 +1,14 @@
+{
+  "filePath": ".spec-workflow/specs/bomb-disposal-cat/design.md",
+  "currentVersion": 1,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-24T15:06:38.553Z",
+      "trigger": "initial",
+      "approvalId": "approval_1761318398548_mbea2u0so",
+      "approvalTitle": "Bomb Disposal Cat - Design"
+    }
+  ]
+}
